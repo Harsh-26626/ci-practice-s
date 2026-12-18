@@ -26,6 +26,8 @@ app.get("/:id", (req: Request, res: Response) => {
 
 // products bik gaye
 
+// paise bhi aa gaye!!!!!!!
+
 app.listen(3000, () => {
   console.log("Server listening to port 3000");
 });
