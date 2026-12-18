@@ -22,6 +22,7 @@ app.get("/:id", (req: Request, res: Response) => {
     id: id,
   });
 });
+// auth ban gaya
 
 app.listen(3000, () => {
   console.log("Server listening to port 3000");
